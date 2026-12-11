@@ -15,4 +15,4 @@
 * `rtl/` — Synthesizable SystemVerilog hardware blocks (`ternary_npu_core.sv`)
 * `tb/` — Cycle-accurate verification testbenches (`tb_ternary_npu.sv`)
 * `model_sim/` — Python `< 2 MB` SRAM quantization & latency simulators
-* `docs/` — Architecture diagrams, GDSII renders & pitch specs.
+* `docs/` — Architecture diagrams, GDSII renders & pitch specs
